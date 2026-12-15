@@ -40,7 +40,7 @@
 </div></header>
 <main class="wrap">
 <h1>ShareUSB — Politica de confidențialitate</h1>
-<p><strong>Data intrării în vigoare: 19 octombrie 2026</strong></p>
+<p><strong>Data intrării în vigoare: 15 decembrie 2026</strong></p>
 <h2>Despre aplicație</h2>
 <p><strong>ShareUSB</strong> (bundle id <code>com.krakiun.shareusb</code>) este o aplicație desktop pentru Windows, macOS și Linux prin care un tehnician lucrează pe telefoane Android și dispozitive USB conectate la alt calculator, după ce proprietarul acelui calculator aprobă cererea. Este publicată de <strong>krakiun-lab</strong> (krakiun.com). Serverul aplicației rulează la <strong>usb.krakiun.com</strong>.</p>
 <h2>Cum funcționează</h2>
@@ -51,6 +51,7 @@
 <p><strong>Contul opțional:</strong> dacă îți faci cont, adresa de email și parola. Parola e stocată ca hash (bcrypt), niciodată în clar.</p>
 <p><strong>Date de conexiune:</strong> adresa IP a calculatoarelor care se conectează la server. Apare în jurnalele serverului, iar IP-ul unui tehnician îi este arătat persoanei care trebuie să-l aprobe.</p>
 <p><strong>Partajări și utilizare:</strong> dacă partajezi un dispozitiv cu alți utilizatori, păstrăm ce e partajat, cu cine și până când. Păstrăm și un jurnal de utilizare (ce dispozitiv, de către ce ID, când și cât timp), ca proprietarul să vadă cine i-a folosit dispozitivele. Se păstrează și ID-urile blocate, grupurile și creditele din grupuri.</p>
+<p><strong>Diagnosticul sesiunilor:</strong> ca să știm dacă o sesiune a mers, aplicația trimite serverului evenimente tehnice: dacă un dispozitiv USB s-a atașat și a pornit în Windows, ce telefoane vede ADB și, pentru un dispozitiv USB partajat, câte comenzi de fiecare tip au trecut (de exemplu, la un cititor de carduri: dacă era un card introdus și câte comenzi a primit; la un stick sau disc: câte citiri și scrieri) și în ce minute a fost activ. Se înregistrează doar numere și tipuri de comenzi — <strong>niciodată conținutul</strong> (nici datele de pe card, nici fișiere, nici sectoare de disc). La finalul sesiunii, tehnicianul poate răspunde și la întrebarea „A funcționat?”.</p>
 <p><strong>Conexiuni AI (opțional):</strong> dacă legi un asistent AI de contul tău, păstrăm tokenurile de acces pentru acea conexiune și lista de unelte permise. Le poți revoca din aplicație și sunt revocate automat când îți schimbi parola.</p>
 <h2>Rapoarte de erori</h2>
 <p>Când aplicația se închide neașteptat, trimite un raport de eroare (versiunea, sistemul de operare, detalii tehnice ale erorii) către <strong>Sentry</strong>, un serviciu de raportare a erorilor. Rapoartele nu conțin emailul, parolele, fișierele sau conținutul telefoanelor.</p>
