@@ -3,6 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google Ads, cu Consent Mode v2: nimic nu se stochează până la „Accept" în bannerul de jos -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  try { if (localStorage.getItem('ck') === 'y') gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } catch (e) {}
+  gtag('js', new Date());
+  gtag('config', 'AW-11139116213');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-11139116213"></script>
 <title>ShareUSB — ورکشاپس کے لیے محفوظ USB اور ADB شیئرنگ</title>
 <meta name="description" content="ورکشاپ نیٹ ورکس کے لیے ریموٹ USB اور ADB شیئرنگ۔ باریک رسائی کنٹرول، مکمل آڈٹ، flash-safe دوبارہ کنکشن، ہمیشہ فعال سروس۔">
 <link rel="canonical" href="https://shareusb.app/ur/">
@@ -192,6 +202,17 @@
   .fcol p{font-size:14px;color:var(--mut);margin:12px 0 0;max-width:300px}
   .fbot{border-top:1px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mut)}
   @media(max-width:820px){.fgrid{grid-template-columns:1fr 1fr}}
+  .fbot a{text-decoration:underline}
+  .fbot a:hover{color:var(--accent)}
+
+  /* bannerul de cookie-uri: „Refuz" la fel de vizibil ca „Accept" */
+  .ck{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:760px;margin:0 auto;background:var(--navy);color:#dfe6f3;border-radius:var(--r);box-shadow:0 14px 40px -12px rgba(0,0,0,.5);padding:16px 18px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+  .ck[hidden]{display:none}
+  .ck p{margin:0;flex:1 1 320px;font-size:14px;line-height:1.5}
+  .ck a{text-decoration:underline;color:#fff}
+  .ck-btns{display:flex;gap:8px;flex-shrink:0}
+  .ck button{font:inherit;font-size:14px;font-weight:600;padding:9px 18px;border-radius:8px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;cursor:pointer}
+  .ck button.on{background:var(--accent);border-color:var(--accent)}
 </style>
 </head>
 <body>
@@ -382,11 +403,39 @@
       <div class="fcol" id="contact"><h4>رابطہ</h4><a href="https://t.me/krakiun" target="_blank" rel="noopener">Telegram · @krakiun</a><a href="mailto:info@shareusb.app">info@shareusb.app</a></div>
     </div>
     <div class="fbot">
-      <span>© 2026 ShareUSB۔ جملہ حقوق محفوظ ہیں۔</span>
+      <span>© 2026 ShareUSB۔ جملہ حقوق محفوظ ہیں۔ · <a href="/privacy/">رازداری کی پالیسی</a> · <a href="#" data-ck-open>کوکی کی ترتیبات</a></span>
       <span class="mono">USB · ADB Remote Control</span>
     </div>
   </div>
 </footer>
+
+<div id="ck" class="ck" role="dialog" aria-label="Cookies" hidden>
+  <p>ہم اپنی اشتہاری مہمات کی پیمائش کے لیے Google Ads کوکیز استعمال کرتے ہیں۔ یہ صرف آپ کی اجازت سے محفوظ ہوتی ہیں۔ <a href="/privacy/">رازداری کی پالیسی</a></p>
+  <div class="ck-btns"><button type="button" data-ck="n">مسترد کریں</button><button type="button" data-ck="y" class="on">قبول کریں</button></div>
+</div>
+
+<script>
+  // Acordul pentru cookie-uri (Google Ads): apare până alegi; „Setări cookie-uri"
+  // din subsol îl redeschide. Alegerea stă în localStorage („y" / „n").
+  (function () {
+    var box = document.getElementById("ck");
+    if (!box) return;
+    var all = function (v) { return {ad_storage: v, ad_user_data: v, ad_personalization: v, analytics_storage: v}; };
+    var saved = null;
+    try { saved = localStorage.getItem("ck"); } catch (e) {}
+    if (!saved) box.hidden = false;
+    box.addEventListener("click", function (e) {
+      var v = e.target.getAttribute && e.target.getAttribute("data-ck");
+      if (!v) return;
+      try { localStorage.setItem("ck", v); } catch (err) {}
+      gtag("consent", "update", all(v === "y" ? "granted" : "denied"));
+      box.hidden = true;
+    });
+    document.querySelectorAll("[data-ck-open]").forEach(function (a) {
+      a.addEventListener("click", function (e) { e.preventDefault(); box.hidden = false; });
+    });
+  })();
+</script>
 
 <script>
   // Auto-detecție OS: pune opțiunea potrivită prima în dropdown-ul de download,

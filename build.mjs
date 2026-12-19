@@ -68,6 +68,7 @@ en:{
  cta_h2:"Ready to get started?", cta_p:"1-click install, drivers included. No account required — you get an ID and you’re online.",
  cta_btn1:"Download for Windows", cta_btn2:"Explore the platform", cta_plats:"Windows (full) · macOS (sharing) · Linux (sharing)",
  foot_tagline:"USB &amp; ADB sharing infrastructure for GSM repair networks.", foot_product:"Product", foot_resources:"Resources", foot_copy:"© 2026 ShareUSB. All rights reserved.",
+ ck_text:"We use Google Ads cookies to measure our ad campaigns. They are only set if you accept.", ck_accept:"Accept", ck_reject:"Decline", ck_more:"Privacy policy", ck_settings:"Cookie settings",
 },
 ro:{
  meta_title:"ShareUSB — Partajare USB &amp; ADB securizată pentru ateliere",
@@ -108,6 +109,7 @@ ro:{
  cta_h2:"Gata de început?", cta_p:"Instalare 1-click, cu tot cu driverele necesare. Fără cont obligatoriu — primești un ID și ești online.",
  cta_btn1:"Descarcă pentru Windows", cta_btn2:"Explorează platforma", cta_plats:"Windows (complet) · macOS (partajare) · Linux (partajare)",
  foot_tagline:"Infrastructură de partajare USB &amp; ADB pentru rețele de service GSM.", foot_product:"Produs", foot_resources:"Resurse", foot_copy:"© 2026 ShareUSB. Toate drepturile rezervate.",
+ ck_text:"Folosim cookie-uri Google Ads ca să măsurăm campaniile publicitare. Se pun doar dacă accepți.", ck_accept:"Accept", ck_reject:"Refuz", ck_more:"Politica de confidențialitate", ck_settings:"Setări cookie-uri",
 },
 it:{
  meta_title:"ShareUSB — Condivisione USB &amp; ADB sicura per laboratori",
@@ -148,6 +150,7 @@ it:{
  cta_h2:"Pronto per iniziare?", cta_p:"Installazione 1-click, driver inclusi. Nessun account richiesto — ottieni un ID e sei online.",
  cta_btn1:"Scarica per Windows", cta_btn2:"Esplora la piattaforma", cta_plats:"Windows (completo) · macOS (condivisione) · Linux (condivisione)",
  foot_tagline:"Infrastruttura di condivisione USB &amp; ADB per reti di riparazione GSM.", foot_product:"Prodotto", foot_resources:"Risorse", foot_copy:"© 2026 ShareUSB. Tutti i diritti riservati.",
+ ck_text:"Usiamo i cookie di Google Ads per misurare le nostre campagne pubblicitarie. Vengono impostati solo se accetti.", ck_accept:"Accetta", ck_reject:"Rifiuta", ck_more:"Informativa sulla privacy", ck_settings:"Impostazioni cookie",
 },
 es:{
  meta_title:"ShareUSB — Compartir USB &amp; ADB seguro para talleres",
@@ -188,6 +191,7 @@ es:{
  cta_h2:"¿Listo para empezar?", cta_p:"Instalación 1-clic, con los controladores incluidos. Sin cuenta obligatoria — obtienes un ID y estás en línea.",
  cta_btn1:"Descargar para Windows", cta_btn2:"Explora la plataforma", cta_plats:"Windows (completo) · macOS (compartir) · Linux (compartir)",
  foot_tagline:"Infraestructura de compartición USB &amp; ADB para redes de reparación GSM.", foot_product:"Producto", foot_resources:"Recursos", foot_copy:"© 2026 ShareUSB. Todos los derechos reservados.",
+ ck_text:"Usamos cookies de Google Ads para medir nuestras campañas publicitarias. Solo se instalan si aceptas.", ck_accept:"Aceptar", ck_reject:"Rechazar", ck_more:"Política de privacidad", ck_settings:"Configuración de cookies",
 },
 pt:{
  meta_title:"ShareUSB — Compartilhamento USB &amp; ADB seguro para oficinas",
@@ -228,6 +232,7 @@ pt:{
  cta_h2:"Pronto para começar?", cta_p:"Instalação 1-clique, com os drivers incluídos. Sem conta obrigatória — você recebe um ID e fica on-line.",
  cta_btn1:"Baixar para Windows", cta_btn2:"Explore a plataforma", cta_plats:"Windows (completo) · macOS (compartilhar) · Linux (compartilhar)",
  foot_tagline:"Infraestrutura de compartilhamento USB &amp; ADB para redes de reparo GSM.", foot_product:"Produto", foot_resources:"Recursos", foot_copy:"© 2026 ShareUSB. Todos os direitos reservados.",
+ ck_text:"Usamos cookies do Google Ads para medir nossas campanhas de anúncios. Eles só são ativados se você aceitar.", ck_accept:"Aceitar", ck_reject:"Recusar", ck_more:"Política de privacidade", ck_settings:"Configurações de cookies",
 },
 ru:{
  meta_title:"ShareUSB — Безопасный доступ к USB и ADB для мастерских",
@@ -268,6 +273,7 @@ ru:{
  cta_h2:"Готовы начать?", cta_p:"Установка в 1 клик, драйверы включены. Без обязательного аккаунта — получаешь ID и ты в сети.",
  cta_btn1:"Скачать для Windows", cta_btn2:"Изучить платформу", cta_plats:"Windows (полностью) · macOS (раздача) · Linux (раздача)",
  foot_tagline:"Инфраструктура доступа к USB и ADB для сетей ремонта GSM.", foot_product:"Продукт", foot_resources:"Ресурсы", foot_copy:"© 2026 ShareUSB. Все права защищены.",
+ ck_text:"Мы используем файлы cookie Google Ads, чтобы оценивать нашу рекламу. Они сохраняются, только если вы согласитесь.", ck_accept:"Принять", ck_reject:"Отклонить", ck_more:"Политика конфиденциальности", ck_settings:"Настройки cookie",
 },
 tr:{
  meta_title:"ShareUSB — Atölyeler için güvenli USB &amp; ADB paylaşımı",
@@ -308,6 +314,7 @@ tr:{
  cta_h2:"Başlamaya hazır mısın?", cta_p:"Tek tıkla kurulum, sürücüler dahil. Zorunlu hesap yok — bir kimlik alırsın ve çevrimiçi olursun.",
  cta_btn1:"Windows için indir", cta_btn2:"Platformu keşfet", cta_plats:"Windows (tam) · macOS (paylaşım) · Linux (paylaşım)",
  foot_tagline:"GSM onarım ağları için USB &amp; ADB paylaşım altyapısı.", foot_product:"Ürün", foot_resources:"Kaynaklar", foot_copy:"© 2026 ShareUSB. Tüm hakları saklıdır.",
+ ck_text:"Reklam kampanyalarımızı ölçmek için Google Ads çerezlerini kullanıyoruz. Yalnızca kabul ederseniz yerleştirilir.", ck_accept:"Kabul et", ck_reject:"Reddet", ck_more:"Gizlilik politikası", ck_settings:"Çerez ayarları",
 },
 ar:{
  meta_title:"ShareUSB — مشاركة USB وADB آمنة لورش الصيانة",
@@ -348,6 +355,7 @@ ar:{
  cta_h2:"جاهز للبدء؟", cta_p:"تثبيت بنقرة واحدة، مع التعريفات. بدون حساب إلزامي — تحصل على معرّف وتصبح متصلًا.",
  cta_btn1:"تنزيل لـ Windows", cta_btn2:"استكشف المنصة", cta_plats:"Windows (كامل) · macOS (مشاركة) · Linux (مشاركة)",
  foot_tagline:"بنية مشاركة USB وADB لشبكات إصلاح GSM.", foot_product:"المنتج", foot_resources:"موارد", foot_copy:"© 2026 ShareUSB. جميع الحقوق محفوظة.",
+ ck_text:"نستخدم ملفات تعريف الارتباط من Google Ads لقياس حملاتنا الإعلانية. لا تُحفظ إلا إذا وافقت.", ck_accept:"موافق", ck_reject:"رفض", ck_more:"سياسة الخصوصية", ck_settings:"إعدادات ملفات تعريف الارتباط",
 },
 fa:{
  meta_title:"ShareUSB — اشتراک امن USB و ADB برای تعمیرگاه‌ها",
@@ -388,6 +396,7 @@ fa:{
  cta_h2:"آماده‌ای شروع کنی؟", cta_p:"نصب یک‌کلیکی، همراه با درایورها. بدون حساب اجباری — یک شناسه می‌گیری و آنلاین می‌شوی.",
  cta_btn1:"دانلود برای Windows", cta_btn2:"پلتفرم را کاوش کن", cta_plats:"Windows (کامل) · macOS (اشتراک) · Linux (اشتراک)",
  foot_tagline:"زیرساخت اشتراک USB و ADB برای شبکه‌های تعمیر GSM.", foot_product:"محصول", foot_resources:"منابع", foot_copy:"© 2026 ShareUSB. همهٔ حقوق محفوظ است.",
+ ck_text:"ما از کوکی‌های Google Ads برای سنجش کمپین‌های تبلیغاتی استفاده می‌کنیم. فقط در صورت موافقت شما ذخیره می‌شوند.", ck_accept:"می‌پذیرم", ck_reject:"رد می‌کنم", ck_more:"سیاست حریم خصوصی", ck_settings:"تنظیمات کوکی",
 },
 ur:{
  meta_title:"ShareUSB — ورکشاپس کے لیے محفوظ USB اور ADB شیئرنگ",
@@ -428,6 +437,7 @@ ur:{
  cta_h2:"شروع کرنے کے لیے تیار ہیں؟", cta_p:"ایک کلک انسٹال، ڈرائیورز سمیت۔ اکاؤنٹ لازمی نہیں — آپ کو ایک ID ملتا ہے اور آپ آن لائن ہیں۔",
  cta_btn1:"Windows کے لیے ڈاؤن لوڈ", cta_btn2:"پلیٹ فارم دریافت کریں", cta_plats:"Windows (مکمل) · macOS (شیئرنگ) · Linux (شیئرنگ)",
  foot_tagline:"GSM مرمت نیٹ ورکس کے لیے USB اور ADB شیئرنگ انفراسٹرکچر۔", foot_product:"پروڈکٹ", foot_resources:"وسائل", foot_copy:"© 2026 ShareUSB۔ جملہ حقوق محفوظ ہیں۔",
+ ck_text:"ہم اپنی اشتہاری مہمات کی پیمائش کے لیے Google Ads کوکیز استعمال کرتے ہیں۔ یہ صرف آپ کی اجازت سے محفوظ ہوتی ہیں۔", ck_accept:"قبول کریں", ck_reject:"مسترد کریں", ck_more:"رازداری کی پالیسی", ck_settings:"کوکی کی ترتیبات",
 },
 hi:{
  meta_title:"ShareUSB — रिपेयर शॉप्स के लिए सुरक्षित USB और ADB शेयरिंग",
@@ -468,6 +478,7 @@ hi:{
  cta_h2:"शुरू करने के लिए तैयार हैं?", cta_p:"1-क्लिक इंस्टॉल, ड्राइवर सहित। खाता अनिवार्य नहीं — आपको एक ID मिलता है और आप ऑनलाइन हैं।",
  cta_btn1:"Windows के लिए डाउनलोड", cta_btn2:"प्लेटफ़ॉर्म देखें", cta_plats:"Windows (पूर्ण) · macOS (साझा) · Linux (साझा)",
  foot_tagline:"GSM रिपेयर नेटवर्क के लिए USB और ADB शेयरिंग इन्फ्रास्ट्रक्चर।", foot_product:"उत्पाद", foot_resources:"संसाधन", foot_copy:"© 2026 ShareUSB. सर्वाधिकार सुरक्षित।",
+ ck_text:"हम अपने विज्ञापन अभियानों को मापने के लिए Google Ads कुकीज़ का उपयोग करते हैं। ये केवल आपकी सहमति पर ही सेट होती हैं।", ck_accept:"स्वीकार करें", ck_reject:"अस्वीकार करें", ck_more:"गोपनीयता नीति", ck_settings:"कुकी सेटिंग्स",
 },
 vi:{
  meta_title:"ShareUSB — Chia sẻ USB &amp; ADB an toàn cho tiệm sửa chữa",
@@ -508,6 +519,7 @@ vi:{
  cta_h2:"Sẵn sàng bắt đầu?", cta_p:"Cài đặt 1-click, kèm trình điều khiển. Không bắt buộc tài khoản — bạn nhận một ID và trực tuyến.",
  cta_btn1:"Tải cho Windows", cta_btn2:"Khám phá nền tảng", cta_plats:"Windows (đầy đủ) · macOS (chia sẻ) · Linux (chia sẻ)",
  foot_tagline:"Hạ tầng chia sẻ USB &amp; ADB cho mạng lưới sửa chữa GSM.", foot_product:"Sản phẩm", foot_resources:"Tài nguyên", foot_copy:"© 2026 ShareUSB. Bảo lưu mọi quyền.",
+ ck_text:"Chúng tôi dùng cookie Google Ads để đo hiệu quả quảng cáo. Cookie chỉ được lưu nếu bạn đồng ý.", ck_accept:"Đồng ý", ck_reject:"Từ chối", ck_more:"Chính sách quyền riêng tư", ck_settings:"Cài đặt cookie",
 },
 id:{
  meta_title:"ShareUSB — Berbagi USB &amp; ADB yang aman untuk bengkel",
@@ -548,6 +560,7 @@ id:{
  cta_h2:"Siap untuk memulai?", cta_p:"Instalasi 1-klik, driver disertakan. Tanpa akun wajib — Anda dapat ID dan langsung daring.",
  cta_btn1:"Unduh untuk Windows", cta_btn2:"Jelajahi platform", cta_plats:"Windows (penuh) · macOS (berbagi) · Linux (berbagi)",
  foot_tagline:"Infrastruktur berbagi USB &amp; ADB untuk jaringan reparasi GSM.", foot_product:"Produk", foot_resources:"Sumber daya", foot_copy:"© 2026 ShareUSB. Semua hak dilindungi.",
+ ck_text:"Kami menggunakan cookie Google Ads untuk mengukur kampanye iklan kami. Cookie hanya dipasang jika Anda setuju.", ck_accept:"Terima", ck_reject:"Tolak", ck_more:"Kebijakan privasi", ck_settings:"Pengaturan cookie",
 },
 zh:{
  meta_title:"ShareUSB — 面向维修店的安全 USB 与 ADB 共享",
@@ -588,6 +601,7 @@ zh:{
  cta_h2:"准备好开始了吗？", cta_p:"一键安装，含驱动。无需强制账号 —— 拿到 ID 即刻在线。",
  cta_btn1:"下载 Windows 版", cta_btn2:"探索平台", cta_plats:"Windows（完整）· macOS（共享）· Linux（共享）",
  foot_tagline:"面向 GSM 维修网络的 USB 与 ADB 共享基础设施。", foot_product:"产品", foot_resources:"资源", foot_copy:"© 2026 ShareUSB. 保留所有权利。",
+ ck_text:"我们使用 Google Ads Cookie 来衡量广告效果。只有在您同意后才会设置。", ck_accept:"接受", ck_reject:"拒绝", ck_more:"隐私政策", ck_settings:"Cookie 设置",
 },
 };
 
@@ -619,7 +633,9 @@ for (const [code] of LANGS) {
     .replaceAll("{{SWITCHER}}", switcher(code))
     .replaceAll("{{DL_WIN}}", DL.win)
     .replaceAll("{{DL_MAC}}", DL.mac)
-    .replaceAll("{{DL_LINUX}}", DL.linux);
+    .replaceAll("{{DL_LINUX}}", DL.linux)
+    // politica de confidențialitate există în engleză și română
+    .replaceAll("{{PRIVACY}}", code === "ro" ? "/ro/privacy/" : "/privacy/");
   for (const [k, v] of Object.entries(dict)) html = html.replaceAll(`{{${k}}}`, v);
   // orice placeholder rămas = cheie lipsă
   const left = [...html.matchAll(/\{\{(\w+)\}\}/g)].map((m) => m[1]);
