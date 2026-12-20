@@ -40,7 +40,7 @@
 </div></header>
 <main class="wrap">
 <h1>ShareUSB — Privacy Policy</h1>
-<p><strong>Effective date: 19 December 2026</strong></p>
+<p><strong>Effective date: 20 December 2026</strong></p>
 <h2>About the app</h2>
 <p><strong>ShareUSB</strong> (bundle id <code>com.krakiun.shareusb</code>) is a desktop app for Windows, macOS and Linux that lets a technician work on Android phones and USB devices connected to another computer, after the owner of that computer approves the request. It is published by <strong>krakiun-lab</strong> (krakiun.com). The app's server runs at <strong>usb.krakiun.com</strong>.</p>
 <h2>How it works</h2>
@@ -52,6 +52,7 @@
 <p><strong>Connection data:</strong> the IP address of the computers that connect to our server. It appears in the server logs, and the IP address of a technician is shown to the person who has to approve them.</p>
 <p><strong>Sharing and usage records:</strong> if you share a device with other users, we store what is shared, with whom, and until when. We also keep a usage log (which device was used, by which ID, when and for how long) so the owner can see who used their devices. Blocked IDs, groups and group credits are stored too.</p>
 <p><strong>Session diagnostics:</strong> to know whether a session worked, the app reports technical events to our server: whether a USB device attached and started in Windows, which phones ADB sees, and for a shared USB device how many commands of each type passed (for example, for a smart card reader: whether a card was present and how many commands were sent to it; for a storage device: how many reads and writes) and in which minutes it was active. Only counts and command types are recorded — <strong>never the content</strong> (no card data, no files, no disk sectors). A technician can also answer “Did it work?” at the end of a session.</p>
+<p><strong>Startup check:</strong> once each time the app starts, it reports whether ADB responds, which phones it sees, with their model and state (for example “unauthorized”, or that USB debugging is off), and on Windows whether ShareUSB’s USB drivers are installed and working. This tells us whether the app works on your computer even if you never start a session. It contains no phone contents or files — only models, states and counts.</p>
 <p><strong>AI connections (optional):</strong> if you connect an AI assistant to your account, we store the access tokens for that connection and the list of tools you allowed. You can revoke them in the app, and they are revoked automatically when you change your password.</p>
 <h2>Crash reports</h2>
 <p>When the app crashes, it sends a crash report (app version, operating system, technical error details) to <strong>Sentry</strong>, a crash-reporting service. Reports do not include your e-mail, passwords, files or phone contents.</p>
